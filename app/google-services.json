@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "152278824078",
+    "project_id": "fir-e52a8",
+    "storage_bucket": "fir-e52a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:152278824078:android:91abffc7fd5c6c316245df",
+        "android_client_info": {
+          "package_name": "com.zubayer.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADIsx326oKIc_MgEeoKy-78A4ytL7souQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
